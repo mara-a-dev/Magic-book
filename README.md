@@ -4,7 +4,7 @@ Simple overview of use/purpose.
 
 ## Description
 
-A software/interactive that shows animated videos on a book
+A software/interactive that shows animated videos on a physical book
 
 ## Getting Started
 
