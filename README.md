@@ -1,10 +1,10 @@
-# Fish Tank Simulator
+# Magic Book
 
 Simple overview of use/purpose.
 
 ## Description
 
-A software/interactive that shows a simluator of a fish tank, user can create new fish and send them to the tank.
+A software/interactive that shows animated videos on a book
 
 ## Getting Started
 
@@ -15,7 +15,8 @@ A software/interactive that shows a simluator of a fish tank, user can create ne
 
 ### Screens
 
-* 2 screens
+* 1 projector
+* Pcaps sensors
 
 ### Preview
 
